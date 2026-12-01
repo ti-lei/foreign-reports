@@ -8,10 +8,11 @@ title: CCL
 
 ## 產業報告
 
-> 收錄標記為「CCL」的外資產業報告，共 36 篇。
+> 收錄標記為「CCL」的外資產業報告，共 37 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261130_BofA_Investor-Feedback]] | BofA Securities | 2026-11-30 |
 | [[20261126_GS_China-PCB-CCL-3Q26-Results]] | Goldman Sachs | 2026-11-26 |
 | [[20261123_UBS_EMC-Initiation]] | UBS | 2026-11-23 |
 | [[20261123_UBS_ITEQ-Initiation]] | UBS | 2026-11-23 |
