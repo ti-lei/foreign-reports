@@ -8,10 +8,12 @@ title: AI伺服器
 
 ## 產業報告
 
-> 收錄標記為「AI伺服器」的外資產業報告，共 85 篇。
+> 收錄標記為「AI伺服器」的外資產業報告，共 87 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261201_MS_Kyber-Galaxy-AI-Infrastructure]] | Morgan Stanley | 2026-12-01 |
+| [[20261130_Nomura_China-AI-2027-2028-Outlook]] | Nomura | 2026-11-30 |
 | [[20261123_UBS_EMC-Initiation]] | UBS | 2026-11-23 |
 | [[20261123_UBS_ITEQ-Initiation]] | UBS | 2026-11-23 |
 | [[20261122_MS_Asia-Summit-2026-Feedback]] | Morgan Stanley | 2026-11-22 |

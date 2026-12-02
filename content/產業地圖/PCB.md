@@ -8,11 +8,13 @@ title: PCB
 
 ## 產業報告
 
-> 收錄標記為「PCB」的外資產業報告，共 50 篇。
+> 收錄標記為「PCB」的外資產業報告，共 52 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261201_MS_Kyber-Galaxy-AI-Infrastructure]] | Morgan Stanley | 2026-12-01 |
 | [[20261130_BofA_Investor-Feedback]] | BofA Securities | 2026-11-30 |
+| [[20261130_Nomura_China-AI-2027-2028-Outlook]] | Nomura | 2026-11-30 |
 | [[20261126_GS_China-PCB-CCL-3Q26-Results]] | Goldman Sachs | 2026-11-26 |
 | [[20261118_MS_CCL-Nan-Ya-New-Material-Read-Across]] | Morgan Stanley | 2026-11-18 |
 | [[20261117_BofA_ABF-CCL]] | BofA Securities | 2026-11-17 |
