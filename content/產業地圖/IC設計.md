@@ -8,10 +8,12 @@ title: IC設計
 
 ## 產業報告
 
-> 收錄標記為「IC設計」的外資產業報告，共 14 篇。
+> 收錄標記為「IC設計」的外資產業報告，共 16 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261203_MS_China-AI-GPU-Outlook]] | Morgan Stanley | 2026-12-03 |
+| [[20261203_UBS_Asia-Semis-Pulse]] | UBS | 2026-12-03 |
 | [[20261130_BofA_Investor-Feedback]] | BofA Securities | 2026-11-30 |
 | [[20261123_MS_Driver-ICs-Android-Weakness]] | Morgan Stanley | 2026-11-23 |
 | [[20261117_MS_BIS-Export-Controls]] | Morgan Stanley | 2026-11-17 |

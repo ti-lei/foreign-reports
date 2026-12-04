@@ -8,10 +8,11 @@ title: 光通訊-CPO
 
 ## 產業報告
 
-> 收錄標記為「光通訊-CPO」的外資產業報告，共 41 篇。
+> 收錄標記為「光通訊-CPO」的外資產業報告，共 42 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261203_UBS_Asia-Semis-Pulse]] | UBS | 2026-12-03 |
 | [[20261130_Nomura_China-AI-2027-2028-Outlook]] | Nomura | 2026-11-30 |
 | [[20261127_BofA_SiPho-Foundries]] | BofA Securities | 2026-11-27 |
 | [[20261122_MS_Asia-Summit-2026-Feedback]] | Morgan Stanley | 2026-11-22 |
