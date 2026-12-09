@@ -8,10 +8,11 @@ title: CCL
 
 ## 產業報告
 
-> 收錄標記為「CCL」的外資產業報告，共 41 篇。
+> 收錄標記為「CCL」的外資產業報告，共 42 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261209_Nomura_Asia-AI-Semi-Server]] | Nomura | 2026-12-09 |
 | [[20261208_MS_AI-Supply-Chain]] | Morgan Stanley | 2026-12-08 |
 | [[20261202_Citi_Rubin-Into-Orbit]] | Citi | 2026-12-02 |
 | [[20261201_MS_Kyber-Galaxy-AI-Infrastructure]] | Morgan Stanley | 2026-12-01 |
