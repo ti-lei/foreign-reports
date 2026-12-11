@@ -8,10 +8,11 @@ title: AI伺服器
 
 ## 產業報告
 
-> 收錄標記為「AI伺服器」的外資產業報告，共 92 篇。
+> 收錄標記為「AI伺服器」的外資產業報告，共 93 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261210_MS_NVL72-Racks-Shipment]] | Morgan Stanley | 2026-12-10 |
 | [[20261209_Nomura_Asia-AI-Semi-Server]] | Nomura | 2026-12-09 |
 | [[20261208_MS_AI-Supply-Chain]] | Morgan Stanley | 2026-12-08 |
 | [[20261204_GS_TW-ODM-Brands]] | Goldman Sachs | 2026-12-04 |
