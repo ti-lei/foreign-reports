@@ -7,11 +7,11 @@ sectors: [AI伺服器, ODM]
 ---
 # MS｜NVL72 Rack Shipments in November; 2027 Rack Forecast Largely Unchanged
 
-**券商**：Morgan Stanley
-**分析師**：Howard Kao、Irene Yen、Andy Meng, CFA
-**日期**：2026-12-10
-**主題**：GB200/GB300 NVL72 機架 11 月出貨追蹤，2027 年預測約 90.9K 台大致不變
-**評級**：Industry View In-Line；ODM 偏好 Wistron > Hon Hai > Quanta（依 PT 上行空間），三者皆 OW
+**券商**：Morgan Stanley  
+**分析師**：Howard Kao、Irene Yen、Andy Meng, CFA  
+**日期**：2026-12-10  
+**主題**：GB200/GB300 NVL72 機架 11 月出貨追蹤，2027 年預測約 90.9K 台大致不變  
+**評級**：Industry View In-Line；ODM 偏好 Wistron > Hon Hai > Quanta（依 PT 上行空間），三者皆 OW  
 <a href="https://layx.uk/dl?g=產業&b=MS&d=20261210&h=NVL72-Racks-Shipment">📎 下載 PDF</a>
 
 ---
@@ -48,8 +48,8 @@ MS 估計 11 月 NVL72 機架產出約 8.8K 台（+21% m/m，10 月被下修為 
 | Quanta | 2026 年 21.6K 台、2027 年 23.5K 台（+9% y/y），份額 26% 不變 | 報告未載 | — |
 | 標的偏好 | Wistron > Hon Hai > Quanta（前次為 Wistron > Quanta > Hon Hai） | 報告未載 | 偏好順序調整 |
 
-**偏好排序**：Wistron > Hon Hai > Quanta
-**個股**：3231.TW（OW）、2317.TW（OW）、2382.TW（OW）
+**偏好排序**：Wistron > Hon Hai > Quanta  
+**個股**：3231.TW（OW）、2317.TW（OW）、2382.TW（OW）  
 
 ---
 
