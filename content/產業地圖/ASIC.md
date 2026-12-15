@@ -8,10 +8,11 @@ title: ASIC
 
 ## 產業報告
 
-> 收錄標記為「ASIC」的外資產業報告，共 15 篇。
+> 收錄標記為「ASIC」的外資產業報告，共 16 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261214_GFHK_2027-Outlook]] | GF Securities (Hong Kong) | 2026-12-14 |
 | [[20261209_Nomura_Asia-AI-Semi-Server]] | Nomura | 2026-12-09 |
 | [[20261208_MS_AI-Supply-Chain]] | Morgan Stanley | 2026-12-08 |
 | [[20261204_GS_Taiwan-Semis-15-Initiations]] | Goldman Sachs | 2026-12-04 |
