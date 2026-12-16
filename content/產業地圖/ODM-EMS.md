@@ -8,10 +8,11 @@ title: ODM-EMS
 
 ## 產業報告
 
-> 收錄標記為「ODM-EMS」的外資產業報告，共 29 篇。
+> 收錄標記為「ODM-EMS」的外資產業報告，共 30 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261215_MS_AI-Infra-Deployment-Risks]] | Morgan Stanley | 2026-12-15 |
 | [[20261214_MS_Monthly-Databook-iOS]] | Morgan Stanley | 2026-12-14 |
 | [[20261204_GS_TW-ODM-Brands]] | Goldman Sachs | 2026-12-04 |
 | [[20261202_Citi_Rubin-Into-Orbit]] | Citi | 2026-12-02 |
