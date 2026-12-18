@@ -8,10 +8,11 @@ title: AI伺服器
 
 ## 產業報告
 
-> 收錄標記為「AI伺服器」的外資產業報告，共 96 篇。
+> 收錄標記為「AI伺服器」的外資產業報告，共 97 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261217_MS_GPU-Server-Business-Model]] | Morgan Stanley | 2026-12-17 |
 | [[20261215_MS_AI-Infra-Deployment-Risks]] | Morgan Stanley | 2026-12-15 |
 | [[20261214_GFHK_2027-Outlook]] | GF Securities (Hong Kong) | 2026-12-14 |
 | [[20261210_Citi_Taiwan-Electronics-Monthly]] | Citi | 2026-12-10 |
