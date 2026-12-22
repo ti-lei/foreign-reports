@@ -8,10 +8,11 @@ title: PCB
 
 ## 產業報告
 
-> 收錄標記為「PCB」的外資產業報告，共 55 篇。
+> 收錄標記為「PCB」的外資產業報告，共 56 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261221_MS_MLCC-ABF]] | Morgan Stanley | 2026-12-21 |
 | [[20261214_GFHK_2027-Outlook]] | GF Securities (Hong Kong) | 2026-12-14 |
 | [[20261209_Nomura_Asia-AI-Semi-Server]] | Nomura | 2026-12-09 |
 | [[20261208_MS_AI-Supply-Chain]] | Morgan Stanley | 2026-12-08 |
