@@ -8,10 +8,11 @@ title: IC設計
 
 ## 產業報告
 
-> 收錄標記為「IC設計」的外資產業報告，共 19 篇。
+> 收錄標記為「IC設計」的外資產業報告，共 20 篇。
 
 | 標題 | 來源 | 日期 |
 |---|---|---|
+| [[20261223_GS_Quantum-Computing]] | Goldman Sachs | 2026-12-23 |
 | [[20261218_MS_China-AI-GPUs]] | Morgan Stanley | 2026-12-18 |
 | [[20261207_MS_Quantum-Security]] | Morgan Stanley | 2026-12-07 |
 | [[20261204_GS_Taiwan-Semis-15-Initiations]] | Goldman Sachs | 2026-12-04 |
