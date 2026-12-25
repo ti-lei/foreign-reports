@@ -8,6 +8,7 @@ rating: Overweight
 tp: 1000
 sectors: [記憶體]
 ---
+<a href="https://layx.uk/dl?t=MU&b=MS&d=20261218">📎 下載 PDF</a><br>
 **MS｜美光 (MU)｜2026-12-18｜FQ1 財報後更新（Idea）**
 **評等** Overweight（維持）　**目標價** US\$1,000（↓ from US\$1,080）　**估值** 25x through-cycle EPS US\$40（原 27x，目標倍數小幅下調，仍高於半導體同業）  
 **EPS 預估** FY27E US\$184.54　FY28E US\$208.29　FY29E US\$100.61
