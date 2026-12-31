@@ -4,7 +4,7 @@ date: 2026-12-15
 modified: 2026-12-15
 source: "犇亞"
 ---
-# Oracle（ORCL.US）：FY2Q27（2026年11月季度）財報優於市場 | 2026-12-15
+# Oracle | 2026-12-15
 
 > 來源：犇亞 memo
 
